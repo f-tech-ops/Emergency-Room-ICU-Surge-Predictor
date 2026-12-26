@@ -98,9 +98,9 @@ privacy:
 
 facility_defaults:
   facility_id: "HOSP_MAIN"
-  er_bays: 55
-  icu_staffed_beds: 40
-  ventilators: 28
+  er_bays: 60
+  icu_staffed_beds: 110
+  ventilators: 42
 
 alerts:
   icu_occupancy_watch: 0.80

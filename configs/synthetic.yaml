@@ -6,11 +6,11 @@ seed: 42
 
 facility:
   facility_id: "HOSP_MAIN"
-  er_bays: 55
-  icu_staffed_beds: 40
-  ventilators: 28
+  er_bays: 60
+  icu_staffed_beds: 110
+  ventilators: 42
   base_er_arrivals_per_day: 215.0
-  base_icu_census: 28
+  base_icu_census: 80
   base_icu_admit_prob: 0.085
   base_vent_prob_given_icu: 0.56
   ambulance_share_base: 0.24

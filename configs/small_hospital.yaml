@@ -10,8 +10,8 @@ facility:
   icu_staffed_beds: 10
   ventilators: 7
   base_er_arrivals_per_day: 60.0
-  base_icu_census: 6
-  base_icu_admit_prob: 0.075
+  base_icu_census: 7
+  base_icu_admit_prob: 0.032
   base_vent_prob_given_icu: 0.50
   ambulance_share_base: 0.20
 

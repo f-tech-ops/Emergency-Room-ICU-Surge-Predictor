@@ -101,7 +101,8 @@ class LightGBMForecaster:
                 X_fit,
                 y_fit,
                 sample_weight=w_fit,
-                eval_set=[(X_es, y_es)],
+                eval_X=X_es,
+                eval_y=y_es,
                 callbacks=[lgb.early_stopping(self.early_stopping_rounds, verbose=False)],
             )
         else:
