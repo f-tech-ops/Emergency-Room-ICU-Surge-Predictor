@@ -1,0 +1,36 @@
+# Small community hospital preset to demonstrate low-count ICU noise handling
+preset_name: small_hospital
+start_date: "2023-01-01"
+n_days: 1095
+seed: 108
+
+facility:
+  facility_id: "HOSP_SMALL"
+  er_bays: 18
+  icu_staffed_beds: 10
+  ventilators: 7
+  base_er_arrivals_per_day: 60.0
+  base_icu_census: 6
+  base_icu_admit_prob: 0.075
+  base_vent_prob_given_icu: 0.50
+  ambulance_share_base: 0.20
+
+changepoint:
+  enabled: true
+  date: "2024-09-15"
+  er_arrival_shift_pct: -0.05
+  icu_admit_prob_delta: 0.010
+  description: "Neighboring urgent care clinic opened; slight drop in low-acuity walk-ins"
+
+missingness:
+  aqi_missing_rate: 0.025
+  weather_missing_rate: 0.008
+  epi_delay_days_min: 5
+  epi_delay_days_max: 8
+
+forecast_noise:
+  temp_std_24h: 1.0
+  temp_std_48h: 1.8
+  temp_std_72h: 2.6
+  precip_rel_noise_72h: 0.35
+  pressure_std_72h: 2.8

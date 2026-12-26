@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Runtime data & generated artifacts (keep directory placeholders)
+data/*
+!data/.gitkeep
+artifacts/*
+!artifacts/.gitkeep
+
+# Local env & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+*.log
+
+# Streamlit local secrets
+.streamlit/secrets.toml

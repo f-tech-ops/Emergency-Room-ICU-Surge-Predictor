@@ -1,0 +1,39 @@
+# Medium-to-large tertiary hospital synthetic generator preset (3 years)
+preset_name: tertiary_main
+start_date: "2023-01-01"
+n_days: 1095
+seed: 42
+
+facility:
+  facility_id: "HOSP_MAIN"
+  er_bays: 55
+  icu_staffed_beds: 40
+  ventilators: 28
+  base_er_arrivals_per_day: 215.0
+  base_icu_census: 28
+  base_icu_admit_prob: 0.085
+  base_vent_prob_given_icu: 0.56
+  ambulance_share_base: 0.24
+
+# Simulated structural changepoint (e.g., EHR migration + urgent-care annex opening)
+changepoint:
+  enabled: true
+  date: "2024-10-01"
+  er_arrival_shift_pct: 0.08
+  icu_admit_prob_delta: 0.012
+  description: "EHR v4 migration & new adjacent urgent care triage diversion rule"
+
+# Inject small realistic missingness pockets in external signals for audit testing
+missingness:
+  aqi_missing_rate: 0.015
+  weather_missing_rate: 0.005
+  epi_delay_days_min: 5
+  epi_delay_days_max: 7
+
+# Weather forecast vintage error growth per horizon (realistic NWP noise)
+forecast_noise:
+  temp_std_24h: 1.0
+  temp_std_48h: 1.8
+  temp_std_72h: 2.6
+  precip_rel_noise_72h: 0.35
+  pressure_std_72h: 2.8
